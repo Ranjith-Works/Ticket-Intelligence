@@ -1,0 +1,5 @@
+{
+  "markdown-pdf.displayHeaderFooter": true,
+  "markdown-pdf.headerTemplate": "<div style=\"font-size:9px; width:100%; text-align:center; color:#666;\">Project Report</div>",
+  "markdown-pdf.footerTemplate": "<div style=\"font-size:9px; width:100%; text-align:center; color:#666;\">Enterprise AI-Powered Ticket Intelligence System &nbsp;&mdash;&nbsp; <span class=\"pageNumber\"></span> / <span class=\"totalPages\"></span></div>"
+}

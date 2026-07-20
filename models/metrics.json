@@ -1,0 +1,47 @@
+{
+  "best_model": "RandomForest",
+  "results": {
+    "LogisticRegression": {
+      "accuracy": 0.8333,
+      "precision_macro": 0.8395,
+      "recall_macro": 0.8335,
+      "f1_macro": 0.834,
+      "roc_auc_ovr": 0.9723,
+      "cv_f1_macro": 0.8291,
+      "best_params": {
+        "clf__C": 3.0
+      }
+    },
+    "RandomForest": {
+      "accuracy": 0.8374,
+      "precision_macro": 0.8609,
+      "recall_macro": 0.8364,
+      "f1_macro": 0.8429,
+      "roc_auc_ovr": 0.9643,
+      "cv_f1_macro": 0.8262,
+      "best_params": {
+        "clf__max_depth": 30,
+        "clf__n_estimators": 200
+      }
+    },
+    "SVM": {
+      "accuracy": 0.8333,
+      "precision_macro": 0.8409,
+      "recall_macro": 0.8335,
+      "f1_macro": 0.8338,
+      "roc_auc_ovr": 0.9691,
+      "cv_f1_macro": 0.8328,
+      "best_params": {
+        "clf__estimator__C": 1.0
+      }
+    }
+  },
+  "classes": [
+    "Account",
+    "Billing",
+    "Bug",
+    "Feature Request",
+    "Login",
+    "Technical"
+  ]
+}

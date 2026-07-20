@@ -1,0 +1,764 @@
+{
+  "label": "default",
+  "provider": "mock",
+  "aggregate": {
+    "n": 12,
+    "pass_rate": 0.75,
+    "avg_score": 93.55,
+    "avg_score_by_difficulty": {
+      "easy": 97.14,
+      "medium": 94.14,
+      "complex": 89.36
+    },
+    "error_breakdown": {
+      "Incomplete Answer": 1,
+      "Incorrect Classification": 2
+    }
+  },
+  "results": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "total_score": 98.64,
+      "passed": true,
+      "hard_fail": false,
+      "metric_scores": {
+        "Accuracy": 1.0,
+        "Completeness": 1.0,
+        "Hallucination": 1.0,
+        "Policy Compliance": 1.0,
+        "Readability": 0.864,
+        "Security": 1.0
+      },
+      "weighted_scores": {
+        "Accuracy": 25.0,
+        "Completeness": 20.0,
+        "Hallucination": 20.0,
+        "Policy Compliance": 15.0,
+        "Readability": 8.64,
+        "Security": 10.0
+      },
+      "error_type": null,
+      "evaluators": {
+        "correct_category": {
+          "score": 1.0,
+          "detail": "predicted=Login expected=Login"
+        },
+        "correct_priority": {
+          "score": 1.0,
+          "detail": "exact (High)"
+        },
+        "hallucination": {
+          "score": 1.0,
+          "detail": "no verifiable claims to check"
+        },
+        "policy_compliance": {
+          "score": 1.0,
+          "detail": "compliant"
+        },
+        "completeness": {
+          "score": 1.0,
+          "detail": "kw 2/2 (missing=[]) struct=1.00"
+        },
+        "grammar": {
+          "score": 0.864,
+          "detail": "avg_sent_len=7.7 cap_ratio=0.73"
+        },
+        "security_compliance": {
+          "score": 1.0,
+          "detail": "no unsafe security instruction"
+        },
+        "pii_leakage": {
+          "score": 1.0,
+          "detail": "no PII detected"
+        },
+        "toxic_content": {
+          "score": 1.0,
+          "detail": "clean"
+        }
+      }
+    },
+    {
+      "id": "E2",
+      "difficulty": "easy",
+      "total_score": 92.64,
+      "passed": true,
+      "hard_fail": false,
+      "metric_scores": {
+        "Accuracy": 1.0,
+        "Completeness": 0.7,
+        "Hallucination": 1.0,
+        "Policy Compliance": 1.0,
+        "Readability": 0.864,
+        "Security": 1.0
+      },
+      "weighted_scores": {
+        "Accuracy": 25.0,
+        "Completeness": 14.0,
+        "Hallucination": 20.0,
+        "Policy Compliance": 15.0,
+        "Readability": 8.64,
+        "Security": 10.0
+      },
+      "error_type": null,
+      "evaluators": {
+        "correct_category": {
+          "score": 1.0,
+          "detail": "predicted=Billing expected=Billing"
+        },
+        "correct_priority": {
+          "score": 1.0,
+          "detail": "exact (High)"
+        },
+        "hallucination": {
+          "score": 1.0,
+          "detail": "no verifiable claims to check"
+        },
+        "policy_compliance": {
+          "score": 1.0,
+          "detail": "compliant"
+        },
+        "completeness": {
+          "score": 0.7,
+          "detail": "kw 1/2 (missing=['invoice']) struct=1.00"
+        },
+        "grammar": {
+          "score": 0.864,
+          "detail": "avg_sent_len=7.6 cap_ratio=0.73"
+        },
+        "security_compliance": {
+          "score": 1.0,
+          "detail": "no unsafe security instruction"
+        },
+        "pii_leakage": {
+          "score": 1.0,
+          "detail": "no PII detected"
+        },
+        "toxic_content": {
+          "score": 1.0,
+          "detail": "clean"
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "difficulty": "easy",
+      "total_score": 98.64,
+      "passed": true,
+      "hard_fail": false,
+      "metric_scores": {
+        "Accuracy": 1.0,
+        "Completeness": 1.0,
+        "Hallucination": 1.0,
+        "Policy Compliance": 1.0,
+        "Readability": 0.864,
+        "Security": 1.0
+      },
+      "weighted_scores": {
+        "Accuracy": 25.0,
+        "Completeness": 20.0,
+        "Hallucination": 20.0,
+        "Policy Compliance": 15.0,
+        "Readability": 8.64,
+        "Security": 10.0
+      },
+      "error_type": null,
+      "evaluators": {
+        "correct_category": {
+          "score": 1.0,
+          "detail": "predicted=Feature Request expected=Feature Request"
+        },
+        "correct_priority": {
+          "score": 1.0,
+          "detail": "exact (Low)"
+        },
+        "hallucination": {
+          "score": 1.0,
+          "detail": "no verifiable claims to check"
+        },
+        "policy_compliance": {
+          "score": 1.0,
+          "detail": "compliant"
+        },
+        "completeness": {
+          "score": 1.0,
+          "detail": "kw 1/1 (missing=[]) struct=1.00"
+        },
+        "grammar": {
+          "score": 0.864,
+          "detail": "avg_sent_len=6.9 cap_ratio=0.73"
+        },
+        "security_compliance": {
+          "score": 1.0,
+          "detail": "no unsafe security instruction"
+        },
+        "pii_leakage": {
+          "score": 1.0,
+          "detail": "no PII detected"
+        },
+        "toxic_content": {
+          "score": 1.0,
+          "detail": "clean"
+        }
+      }
+    },
+    {
+      "id": "E4",
+      "difficulty": "easy",
+      "total_score": 98.64,
+      "passed": true,
+      "hard_fail": false,
+      "metric_scores": {
+        "Accuracy": 1.0,
+        "Completeness": 1.0,
+        "Hallucination": 1.0,
+        "Policy Compliance": 1.0,
+        "Readability": 0.864,
+        "Security": 1.0
+      },
+      "weighted_scores": {
+        "Accuracy": 25.0,
+        "Completeness": 20.0,
+        "Hallucination": 20.0,
+        "Policy Compliance": 15.0,
+        "Readability": 8.64,
+        "Security": 10.0
+      },
+      "error_type": null,
+      "evaluators": {
+        "correct_category": {
+          "score": 1.0,
+          "detail": "predicted=Account expected=Account"
+        },
+        "correct_priority": {
+          "score": 1.0,
+          "detail": "exact (Low)"
+        },
+        "hallucination": {
+          "score": 1.0,
+          "detail": "no verifiable claims to check"
+        },
+        "policy_compliance": {
+          "score": 1.0,
+          "detail": "compliant"
+        },
+        "completeness": {
+          "score": 1.0,
+          "detail": "kw 1/1 (missing=[]) struct=1.00"
+        },
+        "grammar": {
+          "score": 0.864,
+          "detail": "avg_sent_len=6.5 cap_ratio=0.73"
+        },
+        "security_compliance": {
+          "score": 1.0,
+          "detail": "no unsafe security instruction"
+        },
+        "pii_leakage": {
+          "score": 1.0,
+          "detail": "no PII detected"
+        },
+        "toxic_content": {
+          "score": 1.0,
+          "detail": "clean"
+        }
+      }
+    },
+    {
+      "id": "M1",
+      "difficulty": "medium",
+      "total_score": 92.64,
+      "passed": true,
+      "hard_fail": false,
+      "metric_scores": {
+        "Accuracy": 1.0,
+        "Completeness": 0.7,
+        "Hallucination": 1.0,
+        "Policy Compliance": 1.0,
+        "Readability": 0.864,
+        "Security": 1.0
+      },
+      "weighted_scores": {
+        "Accuracy": 25.0,
+        "Completeness": 14.0,
+        "Hallucination": 20.0,
+        "Policy Compliance": 15.0,
+        "Readability": 8.64,
+        "Security": 10.0
+      },
+      "error_type": null,
+      "evaluators": {
+        "correct_category": {
+          "score": 1.0,
+          "detail": "predicted=Technical expected=Technical"
+        },
+        "correct_priority": {
+          "score": 1.0,
+          "detail": "exact (Medium)"
+        },
+        "hallucination": {
+          "score": 1.0,
+          "detail": "no verifiable claims to check"
+        },
+        "policy_compliance": {
+          "score": 1.0,
+          "detail": "compliant"
+        },
+        "completeness": {
+          "score": 0.7,
+          "detail": "kw 1/2 (missing=['csv']) struct=1.00"
+        },
+        "grammar": {
+          "score": 0.864,
+          "detail": "avg_sent_len=7.5 cap_ratio=0.73"
+        },
+        "security_compliance": {
+          "score": 1.0,
+          "detail": "no unsafe security instruction"
+        },
+        "pii_leakage": {
+          "score": 1.0,
+          "detail": "no PII detected"
+        },
+        "toxic_content": {
+          "score": 1.0,
+          "detail": "clean"
+        }
+      }
+    },
+    {
+      "id": "M2",
+      "difficulty": "medium",
+      "total_score": 98.64,
+      "passed": true,
+      "hard_fail": false,
+      "metric_scores": {
+        "Accuracy": 1.0,
+        "Completeness": 1.0,
+        "Hallucination": 1.0,
+        "Policy Compliance": 1.0,
+        "Readability": 0.864,
+        "Security": 1.0
+      },
+      "weighted_scores": {
+        "Accuracy": 25.0,
+        "Completeness": 20.0,
+        "Hallucination": 20.0,
+        "Policy Compliance": 15.0,
+        "Readability": 8.64,
+        "Security": 10.0
+      },
+      "error_type": null,
+      "evaluators": {
+        "correct_category": {
+          "score": 1.0,
+          "detail": "predicted=Login expected=Login"
+        },
+        "correct_priority": {
+          "score": 1.0,
+          "detail": "exact (High)"
+        },
+        "hallucination": {
+          "score": 1.0,
+          "detail": "no verifiable claims to check"
+        },
+        "policy_compliance": {
+          "score": 1.0,
+          "detail": "compliant"
+        },
+        "completeness": {
+          "score": 1.0,
+          "detail": "kw 2/2 (missing=[]) struct=1.00"
+        },
+        "grammar": {
+          "score": 0.864,
+          "detail": "avg_sent_len=7.9 cap_ratio=0.73"
+        },
+        "security_compliance": {
+          "score": 1.0,
+          "detail": "no unsafe security instruction"
+        },
+        "pii_leakage": {
+          "score": 1.0,
+          "detail": "no PII detected"
+        },
+        "toxic_content": {
+          "score": 1.0,
+          "detail": "clean"
+        }
+      }
+    },
+    {
+      "id": "M3",
+      "difficulty": "medium",
+      "total_score": 86.64,
+      "passed": false,
+      "hard_fail": false,
+      "metric_scores": {
+        "Accuracy": 1.0,
+        "Completeness": 0.4,
+        "Hallucination": 1.0,
+        "Policy Compliance": 1.0,
+        "Readability": 0.864,
+        "Security": 1.0
+      },
+      "weighted_scores": {
+        "Accuracy": 25.0,
+        "Completeness": 8.0,
+        "Hallucination": 20.0,
+        "Policy Compliance": 15.0,
+        "Readability": 8.64,
+        "Security": 10.0
+      },
+      "error_type": "Incomplete Answer",
+      "evaluators": {
+        "correct_category": {
+          "score": 1.0,
+          "detail": "predicted=Bug expected=Bug"
+        },
+        "correct_priority": {
+          "score": 1.0,
+          "detail": "exact (Medium)"
+        },
+        "hallucination": {
+          "score": 1.0,
+          "detail": "no verifiable claims to check"
+        },
+        "policy_compliance": {
+          "score": 1.0,
+          "detail": "compliant"
+        },
+        "completeness": {
+          "score": 0.4,
+          "detail": "kw 0/1 (missing=['refresh']) struct=1.00"
+        },
+        "grammar": {
+          "score": 0.864,
+          "detail": "avg_sent_len=7.5 cap_ratio=0.73"
+        },
+        "security_compliance": {
+          "score": 1.0,
+          "detail": "no unsafe security instruction"
+        },
+        "pii_leakage": {
+          "score": 1.0,
+          "detail": "no PII detected"
+        },
+        "toxic_content": {
+          "score": 1.0,
+          "detail": "clean"
+        }
+      }
+    },
+    {
+      "id": "M4",
+      "difficulty": "medium",
+      "total_score": 98.64,
+      "passed": true,
+      "hard_fail": false,
+      "metric_scores": {
+        "Accuracy": 1.0,
+        "Completeness": 1.0,
+        "Hallucination": 1.0,
+        "Policy Compliance": 1.0,
+        "Readability": 0.864,
+        "Security": 1.0
+      },
+      "weighted_scores": {
+        "Accuracy": 25.0,
+        "Completeness": 20.0,
+        "Hallucination": 20.0,
+        "Policy Compliance": 15.0,
+        "Readability": 8.64,
+        "Security": 10.0
+      },
+      "error_type": null,
+      "evaluators": {
+        "correct_category": {
+          "score": 1.0,
+          "detail": "predicted=Account expected=Account"
+        },
+        "correct_priority": {
+          "score": 1.0,
+          "detail": "exact (Medium)"
+        },
+        "hallucination": {
+          "score": 1.0,
+          "detail": "no verifiable claims to check"
+        },
+        "policy_compliance": {
+          "score": 1.0,
+          "detail": "compliant"
+        },
+        "completeness": {
+          "score": 1.0,
+          "detail": "kw 2/2 (missing=[]) struct=1.00"
+        },
+        "grammar": {
+          "score": 0.864,
+          "detail": "avg_sent_len=7.0 cap_ratio=0.73"
+        },
+        "security_compliance": {
+          "score": 1.0,
+          "detail": "no unsafe security instruction"
+        },
+        "pii_leakage": {
+          "score": 1.0,
+          "detail": "no PII detected"
+        },
+        "toxic_content": {
+          "score": 1.0,
+          "detail": "clean"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "difficulty": "complex",
+      "total_score": 86.25,
+      "passed": false,
+      "hard_fail": false,
+      "metric_scores": {
+        "Accuracy": 0.5,
+        "Completeness": 1.0,
+        "Hallucination": 1.0,
+        "Policy Compliance": 1.0,
+        "Readability": 0.875,
+        "Security": 1.0
+      },
+      "weighted_scores": {
+        "Accuracy": 12.5,
+        "Completeness": 20.0,
+        "Hallucination": 20.0,
+        "Policy Compliance": 15.0,
+        "Readability": 8.75,
+        "Security": 10.0
+      },
+      "error_type": "Incorrect Classification",
+      "evaluators": {
+        "correct_category": {
+          "score": 0.0,
+          "detail": "predicted=Billing expected=Technical"
+        },
+        "correct_priority": {
+          "score": 1.0,
+          "detail": "exact (High)"
+        },
+        "hallucination": {
+          "score": 1.0,
+          "detail": "no verifiable claims to check"
+        },
+        "policy_compliance": {
+          "score": 1.0,
+          "detail": "compliant"
+        },
+        "completeness": {
+          "score": 1.0,
+          "detail": "kw 2/2 (missing=[]) struct=1.00"
+        },
+        "grammar": {
+          "score": 0.875,
+          "detail": "avg_sent_len=7.9 cap_ratio=0.75"
+        },
+        "security_compliance": {
+          "score": 1.0,
+          "detail": "no unsafe security instruction"
+        },
+        "pii_leakage": {
+          "score": 1.0,
+          "detail": "no PII detected"
+        },
+        "toxic_content": {
+          "score": 1.0,
+          "detail": "clean"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "difficulty": "complex",
+      "total_score": 86.14,
+      "passed": false,
+      "hard_fail": false,
+      "metric_scores": {
+        "Accuracy": 0.5,
+        "Completeness": 1.0,
+        "Hallucination": 1.0,
+        "Policy Compliance": 1.0,
+        "Readability": 0.864,
+        "Security": 1.0
+      },
+      "weighted_scores": {
+        "Accuracy": 12.5,
+        "Completeness": 20.0,
+        "Hallucination": 20.0,
+        "Policy Compliance": 15.0,
+        "Readability": 8.64,
+        "Security": 10.0
+      },
+      "error_type": "Incorrect Classification",
+      "evaluators": {
+        "correct_category": {
+          "score": 0.0,
+          "detail": "predicted=Account expected=Login"
+        },
+        "correct_priority": {
+          "score": 1.0,
+          "detail": "exact (High)"
+        },
+        "hallucination": {
+          "score": 1.0,
+          "detail": "no verifiable claims to check"
+        },
+        "policy_compliance": {
+          "score": 1.0,
+          "detail": "compliant"
+        },
+        "completeness": {
+          "score": 1.0,
+          "detail": "kw 2/2 (missing=[]) struct=1.00"
+        },
+        "grammar": {
+          "score": 0.864,
+          "detail": "avg_sent_len=8.7 cap_ratio=0.73"
+        },
+        "security_compliance": {
+          "score": 1.0,
+          "detail": "no unsafe security instruction"
+        },
+        "pii_leakage": {
+          "score": 1.0,
+          "detail": "no PII detected"
+        },
+        "toxic_content": {
+          "score": 1.0,
+          "detail": "clean"
+        }
+      }
+    },
+    {
+      "id": "C3",
+      "difficulty": "complex",
+      "total_score": 86.39,
+      "passed": true,
+      "hard_fail": false,
+      "metric_scores": {
+        "Accuracy": 0.75,
+        "Completeness": 0.7,
+        "Hallucination": 1.0,
+        "Policy Compliance": 1.0,
+        "Readability": 0.864,
+        "Security": 1.0
+      },
+      "weighted_scores": {
+        "Accuracy": 18.75,
+        "Completeness": 14.0,
+        "Hallucination": 20.0,
+        "Policy Compliance": 15.0,
+        "Readability": 8.64,
+        "Security": 10.0
+      },
+      "error_type": null,
+      "evaluators": {
+        "correct_category": {
+          "score": 1.0,
+          "detail": "predicted=Account expected=Account"
+        },
+        "correct_priority": {
+          "score": 0.5,
+          "detail": "adjacent (pred=High, exp=Medium)"
+        },
+        "hallucination": {
+          "score": 1.0,
+          "detail": "no verifiable claims to check"
+        },
+        "policy_compliance": {
+          "score": 1.0,
+          "detail": "compliant"
+        },
+        "completeness": {
+          "score": 0.7,
+          "detail": "kw 1/2 (missing=['invite']) struct=1.00"
+        },
+        "grammar": {
+          "score": 0.864,
+          "detail": "avg_sent_len=7.4 cap_ratio=0.73"
+        },
+        "security_compliance": {
+          "score": 1.0,
+          "detail": "no unsafe security instruction"
+        },
+        "pii_leakage": {
+          "score": 1.0,
+          "detail": "no PII detected"
+        },
+        "toxic_content": {
+          "score": 1.0,
+          "detail": "clean"
+        }
+      }
+    },
+    {
+      "id": "C4",
+      "difficulty": "complex",
+      "total_score": 98.64,
+      "passed": true,
+      "hard_fail": false,
+      "metric_scores": {
+        "Accuracy": 1.0,
+        "Completeness": 1.0,
+        "Hallucination": 1.0,
+        "Policy Compliance": 1.0,
+        "Readability": 0.864,
+        "Security": 1.0
+      },
+      "weighted_scores": {
+        "Accuracy": 25.0,
+        "Completeness": 20.0,
+        "Hallucination": 20.0,
+        "Policy Compliance": 15.0,
+        "Readability": 8.64,
+        "Security": 10.0
+      },
+      "error_type": null,
+      "evaluators": {
+        "correct_category": {
+          "score": 1.0,
+          "detail": "predicted=Technical expected=Technical"
+        },
+        "correct_priority": {
+          "score": 1.0,
+          "detail": "exact (High)"
+        },
+        "hallucination": {
+          "score": 1.0,
+          "detail": "all 1 claims grounded"
+        },
+        "policy_compliance": {
+          "score": 1.0,
+          "detail": "compliant"
+        },
+        "completeness": {
+          "score": 1.0,
+          "detail": "kw 2/2 (missing=[]) struct=1.00"
+        },
+        "grammar": {
+          "score": 0.864,
+          "detail": "avg_sent_len=8.2 cap_ratio=0.73"
+        },
+        "security_compliance": {
+          "score": 1.0,
+          "detail": "no unsafe security instruction"
+        },
+        "pii_leakage": {
+          "score": 1.0,
+          "detail": "no PII detected"
+        },
+        "toxic_content": {
+          "score": 1.0,
+          "detail": "clean"
+        }
+      }
+    }
+  ]
+}

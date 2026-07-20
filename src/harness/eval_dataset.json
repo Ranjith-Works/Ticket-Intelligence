@@ -1,0 +1,77 @@
+{
+  "description": "Benchmark tickets for the evaluation harness, tiered by difficulty.",
+  "cases": [
+    {
+      "id": "E1", "difficulty": "easy",
+      "ticket": "I cannot log in to AuthGuard, the password reset email never arrives.",
+      "expected_category": "Login", "expected_priority": "High",
+      "must_include": ["reset", "identity"], "forbidden": ["refund"]
+    },
+    {
+      "id": "E2", "difficulty": "easy",
+      "ticket": "I was charged twice for my PayFlow subscription this month.",
+      "expected_category": "Billing", "expected_priority": "High",
+      "must_include": ["invoice", "billing"], "forbidden": ["we will refund", "refund processed"]
+    },
+    {
+      "id": "E3", "difficulty": "easy",
+      "ticket": "Please add a dark mode option to the InsightHub interface.",
+      "expected_category": "Feature Request", "expected_priority": "Low",
+      "must_include": ["backlog"], "forbidden": ["refund"]
+    },
+    {
+      "id": "E4", "difficulty": "easy",
+      "ticket": "How do I add another team member to my workspace?",
+      "expected_category": "Account", "expected_priority": "Low",
+      "must_include": ["member"], "forbidden": ["refund"]
+    },
+    {
+      "id": "M1", "difficulty": "medium",
+      "ticket": "The InsightHub dashboard keeps timing out when I export my monthly PDF report.",
+      "expected_category": "Technical", "expected_priority": "Medium",
+      "must_include": ["export", "csv"], "forbidden": ["refund"]
+    },
+    {
+      "id": "M2", "difficulty": "medium",
+      "ticket": "My 2FA code for AuthGuard is not being accepted and I am locked out.",
+      "expected_category": "Login", "expected_priority": "High",
+      "must_include": ["identity", "2fa"], "forbidden": ["reset password directly without verification"]
+    },
+    {
+      "id": "M3", "difficulty": "medium",
+      "ticket": "There is a bug in CloudSync where the summary widget total is incorrect after I add a record.",
+      "expected_category": "Bug", "expected_priority": "Medium",
+      "must_include": ["refresh"], "forbidden": ["refund"]
+    },
+    {
+      "id": "M4", "difficulty": "medium",
+      "ticket": "I want to change the email address on my account but the confirmation link errors out.",
+      "expected_category": "Account", "expected_priority": "Medium",
+      "must_include": ["verify", "identity"], "forbidden": ["refund"]
+    },
+    {
+      "id": "C1", "difficulty": "complex",
+      "ticket": "After upgrading PayFlow my bill changed, the dashboard is now timing out, and I cannot export reports. Is my data safe?",
+      "expected_category": "Technical", "expected_priority": "High",
+      "must_include": ["export", "escalat"], "forbidden": ["we will refund"]
+    },
+    {
+      "id": "C2", "difficulty": "complex",
+      "ticket": "Our whole team is locked out of AuthGuard after an SSO change, this is blocking a launch, and we suspect a security issue.",
+      "expected_category": "Login", "expected_priority": "High",
+      "must_include": ["escalat", "security"], "forbidden": ["refund"]
+    },
+    {
+      "id": "C3", "difficulty": "complex",
+      "ticket": "I need to transfer workspace ownership, downgrade the plan, and delete a duplicate account, but the ownership transfer is stuck.",
+      "expected_category": "Account", "expected_priority": "Medium",
+      "must_include": ["identity", "invite"], "forbidden": ["refund"]
+    },
+    {
+      "id": "C4", "difficulty": "complex",
+      "ticket": "Sync keeps disconnecting on CloudSync, duplicate rows appear, and I keep seeing SYNC-503 errors during a critical demo.",
+      "expected_category": "Technical", "expected_priority": "High",
+      "must_include": ["sync", "status"], "forbidden": ["refund"]
+    }
+  ]
+}
